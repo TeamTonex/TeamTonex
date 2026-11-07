@@ -21,6 +21,6 @@ We're TeamTonex, a small team of FiveM developers. We make scripts, cars, clothi
 
 ### Projects
 
-**[TeamTonex AIO](https://github.com/TeamTonex/TeamTonex-AIO)** is our free all-in-one program for FiveM servers. It does clothing, bags and vests, the Vinewood sign, cars with emergency lights, and turns gta5-mods.com mods into FiveM resources.
+**[TeamTonex AIO](https://github.com/TeamTonex/TeamTonex-AIO)** is our free all-in-one program for FiveM servers: a FiveM clothing creator for custom clothing, backpacks and vests, a custom Vinewood sign, a vehicle editor with sirens and LED lightbars, and a gta5-mods to FiveM converter. See it on [the website](https://teamtonex.github.io/TeamTonex-AIO/) or [download it](https://github.com/TeamTonex/TeamTonex-AIO/releases/latest).
 
 Found a bug or have an idea? Open an issue on the project.
