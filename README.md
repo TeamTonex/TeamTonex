@@ -16,11 +16,11 @@ We're TeamTonex, a small team of FiveM developers. We make scripts, cars, clothi
 
 ![FiveM](https://img.shields.io/badge/FiveM-000000?style=for-the-badge&logo=fivem&logoColor=ff9d45)
 ![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=a3e635)
-![Electron](https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=47848F)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=ff9d45)
 ![three.js](https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 
 ### Projects
 
-**[TeamTonex AIO](https://github.com/TeamTonex/TeamTonex-AIO)** is our free all-in-one program for FiveM servers: a FiveM clothing creator for custom clothing, backpacks and vests, a custom Vinewood sign, a vehicle editor with sirens and LED lightbars, and a gta5-mods to FiveM converter. See it on [the website](https://teamtonex.github.io/TeamTonex-AIO/) or [download it](https://github.com/TeamTonex/TeamTonex-AIO/releases/latest).
+**[TeamTonex AIO](https://github.com/TeamTonex/TeamTonex-AIO)** is our free all-in-one program for FiveM servers, written in Rust: a FiveM clothing creator for custom clothing, backpacks and vests, a custom Vinewood sign, a vehicle editor with sirens and LED lightbars, and a gta5-mods to FiveM converter. See it on [the website](https://teamtonex.github.io/TeamTonex-AIO/) or [download it](https://github.com/TeamTonex/TeamTonex-AIO/releases/latest).
 
 Found a bug or have an idea? Open an issue on the project.
