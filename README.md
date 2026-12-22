@@ -21,6 +21,6 @@ We're TeamTonex, a small team of FiveM developers. We make scripts, cars, clothi
 
 ### Projects
 
-**[TeamTonex AIO](https://github.com/TeamTonex/TeamTonex-AIO)** is our free all-in-one program for FiveM servers, written in Rust: a FiveM clothing creator for custom clothing, backpacks and vests, an MLO interior and shell builder, a custom Vinewood sign, a vehicle editor with sirens and LED lightbars, and a gta5-mods to FiveM converter. See it on [the website](https://teamtonex.github.io/TeamTonex-AIO/) or [download it](https://github.com/TeamTonex/TeamTonex-AIO/releases/latest).
+**[TeamTonex AIO](https://github.com/TeamTonex/TeamTonex-AIO)** is our free all-in-one program for FiveM servers, written in Rust: a FiveM clothing creator with ready vests, bags and masks, an MLO interior and shell builder, a custom Vinewood sign, a vehicle editor with sirens and LED lightbars, and a gta5-mods to FiveM converter. See it on [the website](https://teamtonex.github.io/TeamTonex-AIO/), read [the guide](https://teamtonex.github.io/TeamTonex-AIO/guide.html) or [download it](https://github.com/TeamTonex/TeamTonex-AIO/releases/latest).
 
 Found a bug or have an idea? Open an issue on the project.
